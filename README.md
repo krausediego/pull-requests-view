@@ -20,6 +20,10 @@ O comando compila, assina localmente e abre `dist/PRBar.app`. Para gerar o app s
 - Use ⌘F para buscar, Esc para limpar a busca, ⌘R para atualizar e ⌘, para abrir as preferências. O botão no rodapé também dá acesso às preferências e à opção de encerrar.
 - O intervalo padrão é de 5 minutos. É possível escolher 1, 5, 15 ou 30 minutos.
 
+### Validação manual
+
+Abra uma PR em rascunho com a conta ativa no GitHub CLI. No PRBar, pressione ⌘R e busque pelo título com ⌘F. Confira se a PR aparece em **Minhas** e **Todas** e se o clique abre a página correta no GitHub.
+
 ## Dados e limites
 
 O app faz consultas GraphQL de leitura pelo executável `gh`. A autenticação fica a cargo do CLI. O PRBar salva nas preferências locais apenas o intervalo e os identificadores com datas das PRs visualizadas por conta. A lista fica em memória e continua disponível se houver uma falha de rede.
